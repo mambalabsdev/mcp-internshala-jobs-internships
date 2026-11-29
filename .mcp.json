@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-internshala-jobs-internships": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-internshala-jobs-internships"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
