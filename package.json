@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-internshala-jobs-internships",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Internshala Jobs and Internships. India jobs and internships by category and city from public listing pages. Runs on Apify.",
   "type": "module",
   "bin": {
