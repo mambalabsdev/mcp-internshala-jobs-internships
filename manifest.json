@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-internshala-jobs-internships",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for Internshala Jobs and Internships. India jobs and internships by category and city from public listing pages. Runs on Apify.",
   "author": {
     "name": "Mamba Labs"
