@@ -1,0 +1,25 @@
+{
+  "name": "mcp-internshala-jobs-internships",
+  "version": "1.0.3",
+  "description": "MCP server for Internshala Jobs and Internships. India jobs and internships by category and city from public listing pages. Runs on Apify.",
+  "mcpServers": {
+    "mcp-internshala-jobs-internships": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-internshala-jobs-internships"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
