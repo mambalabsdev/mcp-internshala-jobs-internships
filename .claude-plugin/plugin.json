@@ -1,0 +1,49 @@
+{
+  "name": "mamba-internshala-jobs-internships",
+  "displayName": "Internshala Jobs and Internships",
+  "version": "1.0.3",
+  "description": "MCP server for Internshala Jobs and Internships. India jobs and internships by category and city from public listing pages. Runs on Apify.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/internshala-jobs-internships",
+  "repository": "https://github.com/mambalabsdev/mcp-internshala-jobs-internships",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "internshala",
+    "internshala scraper",
+    "india jobs",
+    "internships",
+    "fresher jobs",
+    "job listings",
+    "hiring signals"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/internshala-jobs-internships",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-internshala-jobs-internships/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-internshala-jobs-internships": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-internshala-jobs-internships@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
