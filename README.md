@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs Internshala Jobs and Internships actor on Apify
 
 Give categories, locations, and a listing type, or Internshala listing URLs. The actor reads Internshala's public category and city listing pages and returns one row per listing: title, company, locations, salary or stipend, experience or duration, skills, categories, posted age, and the listing link. It does not open listing detail pages.
 
+New on 2026-12-11: every row also carries `pay_monthly_inr_min` and `pay_monthly_inr_max`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
