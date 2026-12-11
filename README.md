@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Internshala Jobs and Internships actor on Apify. Internshala jobs and internships by category and city, with pay and skills.
 
+![Internshala Jobs and Internships output sample](docs/screenshots/internshala-jobs-internships.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
